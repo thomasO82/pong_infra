@@ -1,6 +1,7 @@
 name: Test du déclenchement Pong
 
 on:
+  workflow_call:
   workflow_dispatch:
 
 jobs:
@@ -8,4 +9,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Confirmer le déclenchement
-        run: echo "Le workflow de pong_infra a bien été lancé"
+        run: echo "Déploiement réussi"
